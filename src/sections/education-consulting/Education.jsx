@@ -3,6 +3,7 @@ import "./Education.css";
 
 function Education() {
     return (
+        <>
         <div id="education-consulting">
         
         <div style={{ 
@@ -49,6 +50,23 @@ function Education() {
             <div className="p-12 clear-both"></div>
         </div>
         </div>
+        <div id="immigration-consulting">
+            <div className="p-10 clear-both"></div>
+            <h1 style={{color: "black", fontSize: '350%'}}>
+                GREECE GOLDEN VISA – IMMIGRATION & RESIDENCY ADVISORY | Immigration Consulting
+            </h1>
+            <p>
+            With a dedicated team of lawyers and immigration specialists, we provide comprehensive advisory services through the Greece Golden Visa Programme, helping individuals and families establish a long-term residency pathway in Europe. Our Services:
+            </p>
+            <ul>
+                <li>⁠Advisory on Greek immigration laws, eligibility requirements and residency benefits.</li>
+                <li>Personalised residency planning and application assessment.</li>
+                <li>Legal consultation, due diligence and investment assessment.</li>
+                <li>Assistance with documentation and residence permit applications.</li>
+                <li>Ongoing legal support, residence permit renewals and post-immigration services.</li>
+            </ul>
+        </div>
+        </>
     )
 }
 
