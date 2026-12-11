@@ -51,7 +51,7 @@ function Education() {
         </div>
         </div>
         <div className="p-10 clear-both"></div>
-        <div id="immigration-consulting">
+        <div id="immigration-consulting" className="p-10">
             <div className="p-10 clear-both"></div>
             <h1 style={{color: "black", fontSize: '350%'}}>
                 GREECE GOLDEN VISA – IMMIGRATION & RESIDENCY ADVISORY | Immigration Consulting
