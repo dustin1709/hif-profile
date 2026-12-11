@@ -55,6 +55,9 @@ function Nav() {
                         <Link to='education-consulting' spy={true} smooth={true} offset={-110} duration={500} onClick={closeMenu}>EDUCATION CONSULTING</Link>
                     </li>
                     <li className='nav-item'>
+                        <Link to='immigration-consulting' spy={true} smooth={true} offset={-110} duration={500} onClick={closeMenu}>IMMIGRATION CONSULTING</Link>
+                    </li>
+                    <li className='nav-item'>
                         <Link to='golden-visa-immigration' spy={true} smooth={true} offset={-110} duration={500} onClick={closeMenu}>GOLDEN VISA IMMIGRATION</Link>
                     </li>
                 </ul>
