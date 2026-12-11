@@ -65,6 +65,8 @@ function Education() {
                 <li>Assistance with documentation and residence permit applications.</li>
                 <li>Ongoing legal support, residence permit renewals and post-immigration services.</li>
             </ul>
+            <div className="p-10 clear-both"></div>
+            <div className="p-10 clear-both"></div>
         </div>
         </>
     )
