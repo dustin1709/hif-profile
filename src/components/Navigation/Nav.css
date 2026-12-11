@@ -62,13 +62,13 @@
 
 @media screen and (max-width: 1254px) {
     .nav-item {
-        font-size: 80%;
+        font-size: 70%;
     }
 }
 
 @media screen and (max-width: 1072px) {
     .nav-item {
-        font-size: 61%;
+        font-size: 51%;
     }
 }
 
