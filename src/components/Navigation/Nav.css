@@ -39,6 +39,7 @@
 
 .header .nav-item {
     padding: 0.70rem;
+    font-size: 75%;
 }
 
 .nav-item .active {
