@@ -50,6 +50,7 @@ function Education() {
             <div className="p-12 clear-both"></div>
         </div>
         </div>
+        <div className="p-10 clear-both"></div>
         <div id="immigration-consulting">
             <div className="p-10 clear-both"></div>
             <h1 style={{color: "black", fontSize: '350%'}}>
